@@ -196,9 +196,9 @@ AIsa provides access to multiple AI models through a unified model gateway, whic
 
 Live Vercel deployments will be added here.
 
-**Grok 4.6:** Coming soon
+Grok 4.6: https://kage-house-grok-4-6.vercel.app
 
-**Qwen 3.8 Max:** Coming soon
+Qwen 3.8 Max: https://kage-house-qwen-3-8-max.vercel.app
 
 ## About This Project
 
