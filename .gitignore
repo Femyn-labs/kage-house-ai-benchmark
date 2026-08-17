@@ -1,0 +1,39 @@
+# Dependencies
+**/node_modules/
+
+# Production builds
+**/dist/
+**/.vite/
+
+# Environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Generated QA artifacts
+**/qa/screenshots/
+**/qa/output/
+**/qa/tmp/
+**/qa/_tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/
+
+# Old unused benchmark
+glm-5-3/
+
+# Local archives
+*.zip
+
+# Qwen development and visual QA artifacts
+qwen-3-8-max/qa/
